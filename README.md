@@ -6,7 +6,7 @@ _Do you like JackIt but don't want to carry around a laptop? Check [this](https:
 
 This is a partial implementation of Bastille's MouseJack exploit. See [mousejack.com](https://www.mousejack.com) for more details. Full credit goes to [Bastille's team](https://www.bastille.net/meet-mousejack-researchers) for discovering this issue and writing the libraries to work with the CrazyRadio PA dongle. Also, thanks to Samy Kamkar for [KeySweeper](http://samy.pl/keysweeper/), to Thorsten Schroeder and Max Moser for their work on [KeyKeriki](http://www.remote-exploit.org/articles/keykeriki_v2_0__8211_2_4ghz/) and to [Travis Goodspeed](http://travisgoodspeed.blogspot.ca/2011/02/promiscuity-is-nrf24l01s-duty.html). We stand on the shoulders of giants.
 
-We have successfully tested with the following hardware:
+We have successfully conducted testing with the following hardwares:
 - Microsoft Wireless Keyboard 800 (including keystroke logging)
 - Microsoft Wireless Mouse 1000
 - [Microsoft Wireless Mobile Mouse 3500](https://www.microsoft.com/accessories/fr-fr/products/mice/wireless-mobile-mouse-3500/gmf-00277?part=GMF-00277)
