@@ -16,7 +16,7 @@ setup(
     description='Exploit framework for MouseJack vulnerability.',
     install_requires=[
         "click==5.1",
-        "pyusb==1.0.0",
+        "pyusb==1.2.1",
         "tabulate==0.7.5",
         "six==1.10.0"
     ],
